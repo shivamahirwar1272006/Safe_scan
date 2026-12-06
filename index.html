@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SafeScan | Security Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">🛡 SafeScan</div>
+    <span class="version">VERSION 2.0</span>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <h1>Security Dashboard</h1>
+        <p>Your personal cyber safety center.</p>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <span>Total Scans</span>
+            <h2 id="totalScans">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>Threats Found</span>
+            <h2 id="threatsFound">0</h2>
+        </div>
+    </section>
+
+    <section class="scanner">
+        <h2>📩 Message Scanner</h2>
+        <textarea id="message"
+        placeholder="Paste your suspicious message here..."></textarea>
+        <button onclick="analyzeMessage()">Analyze Message</button>
+        <div id="result"></div>
+    </section>
+
+    <section class="scanner">
+        <h2>🌐 URL Scanner</h2>
+        <input type="text" id="urlInput"
+        placeholder="Enter website URL...">
+        <button onclick="checkURL()">Check URL</button>
+        <div id="urlResult"></div>
+    </section>
+
+    <section class="history">
+        <div class="history-heading">
+            <h2>📊 Scan History</h2>
+            <button class="clear-btn" onclick="clearHistory()">
+                Clear
+            </button>
+        </div>
+        <div id="historyList">
+            <p>No scans yet.</p>
+        </div>
+    </section>
+
+    <section class="tips">
+        <h2>🛡 Security Tips</h2>
+        <p>• Never share your OTP or password.</p>
+        <p>• Avoid unknown links.</p>
+        <p>• Verify suspicious messages.</p>
+        <p>• Enable two-factor authentication.</p>
+    </section>
+
+</main>
+
+<footer>
+    SafeScan © 2026 | Cyber Safety Platform
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
